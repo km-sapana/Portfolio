@@ -1,13 +1,16 @@
 # Portfolio
 
-My portfolio site: SQL and Python projects, experience, skills and education.
+My portfolio site. Pick a question about the IPL and see the SQL query I wrote and its result, then
+look through my projects, skills and experience.
 
 **Live:** https://km-sapana.github.io/Portfolio/
 
-Plain HTML, CSS and a small JavaScript file, with no build step. It works on phones, has light and
-dark themes, and lets you filter projects by SQL, Python or Web.
+- **Real queries and results:** `data.js` holds them, copied from my
+  [IPL project](https://github.com/km-sapana/ipl-data-analysis)
+- **Charts drawn in the browser** with plain JavaScript, no chart library
+- **Light and dark themes**, a phone layout and keyboard support
+- **No framework or build step:** HTML, CSS and JavaScript
 
-The section layout was inspired by [Ashutosh Gupta's portfolio](https://github.com/Ashutosh-Gupta84/Portfolio).
 IPL data is from [Cricsheet](https://cricsheet.org).
 
 ## Run locally

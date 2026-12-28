@@ -4,209 +4,200 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Km Sapana | SQL Developer and Data Analyst</title>
-  <meta name="claude:search" content="Personal portfolio of Km Sapana, SQL Developer and Data Analyst: SQL and Python projects with charts, work experience, skills and education. One page with light and dark themes and a project filter.">
-  <meta name="description" content="Km Sapana, MCA graduate in Gurugram. SQL, Python and Excel projects: IPL ball-by-ball analysis, railway booking analysis and a team-built reservation system.">
-  <meta name="theme-color" content="#8a2456">
+  <meta name="claude:search" content="Personal portfolio of Km Sapana, SQL Developer and Data Analyst. Visitors pick a cricket question and see the SQL query with its result as a chart, then browse projects, skills with proof, and work experience. Aubergine, pink and marigold design.">
+  <meta name="description" content="Km Sapana, SQL Developer and Data Analyst in Gurugram. Pick a question, see the SQL and the answer: IPL analysis, booking data cleaning and a team-built railway app.">
+  <meta name="theme-color" content="#2b0d26">
   <link rel="canonical" href="https://km-sapana.github.io/Portfolio/">
   <meta property="og:type" content="profile">
   <meta property="og:title" content="Km Sapana | SQL Developer and Data Analyst">
-  <meta property="og:description" content="SQL, Python and Excel projects with real queries, tests and charts.">
+  <meta property="og:description" content="Pick a question, see the SQL and the answer.">
   <meta property="og:url" content="https://km-sapana.github.io/Portfolio/">
-  <meta property="og:image" content="https://km-sapana.github.io/Portfolio/assets/projects/ipl.png">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238a2456'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' fill='white' text-anchor='middle'%3EKS%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <meta property="og:image" content="https://km-sapana.github.io/Portfolio/share.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%232b0d26'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='28' fill='%23ffb52e' text-anchor='middle'%3EKS%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@500;600;700;800&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
+
   <header class="nav" id="top">
     <div class="wrap">
-      <a class="brand" href="#top">Km Sapana</a>
+      <a class="brand" href="#top"><span>KS</span>Km Sapana</a>
       <nav aria-label="Sections">
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
+        <a href="#work">Projects</a>
         <a href="#skills">Skills</a>
-        <a href="#education">Education</a>
+        <a href="#experience">Experience</a>
         <a href="#contact">Contact</a>
       </nav>
-      <button id="theme" type="button">Dark</button>
+      <button class="theme" id="theme" type="button" aria-label="Switch theme">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z"/></svg>
+      </button>
     </div>
   </header>
 
   <main id="main">
     <section class="hero">
-      <div class="wrap hero-grid">
-        <div>
-          <h1>I turn messy data into answers with SQL</h1>
-          <p class="lead">I'm Sapana, an MCA graduate in Gurugram. I clean data with Python, design the tables that hold it and write the queries that explain it. I'm looking for a SQL Developer or Data Analyst role.</p>
+      <div class="wrap">
+        <div class="intro">
+          <p class="hello">Hi, I'm Km Sapana</p>
+          <h1>I ask data good questions, in SQL.</h1>
+          <p class="lead">SQL developer and data analyst in Gurugram. I clean messy data, design the tables that hold it, and write the queries that explain it.</p>
           <p class="cta">
-            <a class="btn primary" href="#projects">See my projects</a>
-            <a class="btn" href="assets/Km_Sapana_Resume.pdf">Resume (PDF)</a>
+            <a class="btn sun" href="#work">Try a query</a>
+            <a class="btn line" href="assets/Km_Sapana_Resume.pdf">View resume</a>
           </p>
-          <p class="social">
-            <a href="https://github.com/km-sapana">github.com/km-sapana</a>
-            <a href="https://www.linkedin.com/in/km-sapana">linkedin.com/in/km-sapana</a>
+          <p class="find">
+            <a href="https://github.com/km-sapana"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.1 4.7 18 5 18 5c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
+            <a href="https://www.linkedin.com/in/km-sapana"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5z"/></svg>LinkedIn</a>
           </p>
         </div>
-        <figure class="query">
-          <figcaption>From my IPL project: who wins after the toss?</figcaption>
-<pre><code><b>SELECT</b> toss_decision <b>AS</b> decision,
-       <b>COUNT</b>(*) <b>AS</b> matches,
-       <b>ROUND</b>(100.0 * <b>SUM</b>(winner = toss_winner)
-             / <b>COUNT</b>(*), 1) <b>AS</b> won_pct
-<b>FROM</b> matches
-<b>WHERE</b> result &lt;&gt; 'no result'
-<b>GROUP BY</b> toss_decision;</code></pre>
-          <table>
-            <thead><tr><th>decision</th><th>matches</th><th>won_pct</th></tr></thead>
-            <tbody>
-              <tr><td>bat</td><td>414</td><td>45.4</td></tr>
-              <tr class="hit"><td>field</td><td>820</td><td>54.4</td></tr>
-            </tbody>
-          </table>
+        <div class="portrait">
+          <div class="arch"><b aria-hidden="true">KS</b><img id="photo" src="https://avatars.githubusercontent.com/u/242256770?v=4&amp;s=480" alt="Km Sapana" width="480" height="480"></div>
+          <p class="chip one"><b>295,557</b> deliveries queried</p>
+          <p class="chip two"><b>37</b> tests on every push</p>
+          <p class="chip three"><b>1</b> merged team fix</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ask" id="work">
+      <div class="wrap">
+        <div class="head">
+          <h2>Pick a question. See the SQL and the answer.</h2>
+          <p>This is my <strong>IPL data analysis</strong>: every men's match from 2008 to 2026, cleaned in Python and loaded into a two-table database. These are the real queries and results.</p>
+        </div>
+        <div class="tabs" role="tablist" aria-label="Questions" id="tabs"></div>
+        <div class="console" role="tabpanel" id="panel" aria-live="polite">
+          <div class="code"><p class="file" id="file"></p><pre tabindex="0"><code id="sql"></code></pre></div>
+          <div class="result"><p class="answer" id="answer"></p><div id="chart"></div></div>
+        </div>
+        <ul class="facts">
+          <li><b>1,243</b> matches</li>
+          <li><b>41 to 36</b> venue names merged into real grounds</li>
+          <li><b>15</b> tests, checked against the real champions</li>
+          <li><a href="https://github.com/km-sapana/ipl-data-analysis">See the code on GitHub</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="clean">
+      <div class="wrap duo">
+        <div>
+          <h2>Bad rows don't get through</h2>
+          <p><strong>Railway booking analysis</strong> takes a messy export, separates the bad rows, answers business questions in SQL and writes an Excel MIS report. The data is generated sample data, not real railway figures.</p>
+          <ul>
+            <li>Every rejected row is saved with its reason</li>
+            <li>RANK, LAG and CTEs for route share, monthly change and cancellations</li>
+            <li>22 tests cover the cleaning rules, SQL totals and the report</li>
+          </ul>
+          <p class="links"><a href="https://github.com/km-sapana/railway-booking-analysis">Code</a><a href="https://github.com/km-sapana/railway-booking-analysis/tree/main/sql/queries">SQL queries</a></p>
+        </div>
+        <figure class="flow">
+          <figcaption>5,064 raw rows</figcaption>
+          <div class="split"><span style="flex:97"><b>4,915</b> kept</span><span class="out" style="flex:9"><b>149</b></span></div>
+          <p class="why">Why 149 rows were rejected</p>
+          <dl>
+            <div><dt>Duplicate booking</dt><dd style="--w:100%"><i></i>64</dd></div>
+            <div><dt>Invalid seat count</dt><dd style="--w:62.5%"><i></i>40</dd></div>
+            <div><dt>Unknown train</dt><dd style="--w:39%"><i></i>25</dd></div>
+            <div><dt>Travel before booking</dt><dd style="--w:31%"><i></i>20</dd></div>
+          </dl>
         </figure>
       </div>
-      <ul class="wrap stats">
-        <li><b>295,557</b> IPL deliveries loaded and queried</li>
-        <li><b>13</b> SQL queries across two projects</li>
-        <li><b>37</b> automated tests, run on every push</li>
-        <li><b>1</b> pull request merged into a team project</li>
-      </ul>
     </section>
 
-    <section id="projects">
-      <div class="wrap">
-        <div class="row">
-          <h2>Projects</h2>
-          <div class="filters" role="group" aria-label="Filter projects">
-            <button type="button" data-f="all" aria-pressed="true">All</button>
-            <button type="button" data-f="sql" aria-pressed="false">SQL</button>
-            <button type="button" data-f="python" aria-pressed="false">Python</button>
-            <button type="button" data-f="web" aria-pressed="false">Web</button>
-          </div>
-        </div>
-
-        <article data-tags="sql python">
-          <img src="assets/projects/ipl.png" width="1200" height="630" alt="Line chart: average first-innings IPL score rising from 163 in 2008 to 196 in 2026">
-          <div>
-            <h3>IPL Data Analysis</h3>
-            <p>Every men's IPL match from 2008 to 2026, using real ball-by-ball data from Cricsheet, cleaned in Python and analysed in SQL.</p>
-            <ul>
-              <li>Average first-innings scores rose from 163 to 196, mostly from 2023 onwards</li>
-              <li>Toss winners won only 51.4% of matches</li>
-              <li>41 venue names mapped to 36 grounds; ties, super overs and rain-shortened matches handled</li>
-              <li>15 tests, including the champions checked against the real winners</li>
-            </ul>
-            <p class="tech">Python, pandas, SQL (SQLite), Matplotlib, pytest</p>
-            <p class="links"><a href="https://github.com/km-sapana/ipl-data-analysis">Source code</a> <a href="https://github.com/km-sapana/ipl-data-analysis/tree/main/sql/queries">SQL queries</a></p>
-          </div>
-        </article>
-
-        <article data-tags="sql python">
-          <img src="assets/projects/bookings.png" width="1200" height="660" loading="lazy" alt="Bar chart of revenue by railway route, led by Lucknow to Mumbai">
-          <div>
-            <h3>Railway Booking Analysis</h3>
-            <p>Takes a messy booking export, separates the bad rows, answers business questions in SQL and writes an Excel MIS report. The data is generated sample data, not real railway figures.</p>
-            <ul>
-              <li>5,064 raw rows in, 4,915 kept, every rejected row saved with its reason</li>
-              <li>RANK, LAG and CTEs for route share, monthly change and cancellations</li>
-              <li>22 tests covering cleaning rules, SQL totals and the Excel report</li>
-            </ul>
-            <p class="tech">Python, pandas, SQL (SQLite), Excel (openpyxl), pytest</p>
-            <p class="links"><a href="https://github.com/km-sapana/railway-booking-analysis">Source code</a> <a href="https://github.com/km-sapana/railway-booking-analysis/tree/main/sql/queries">SQL queries</a></p>
-          </div>
-        </article>
-
-        <article data-tags="python web">
+    <section class="team">
+      <div class="wrap duo">
+        <figure class="window">
+          <div aria-hidden="true"><i></i><i></i><i></i></div>
           <img src="assets/projects/railway.jpg" width="1200" height="750" loading="lazy" alt="Available trains page of the Railway Reservation System">
-          <div>
-            <h3>Railway Reservation System</h3>
-            <p>BCA team project with Ashutosh Gupta and Ayush Kumar Singh: a train booking website with an admin area.</p>
-            <ul>
-              <li>In 2026 I reported four bugs in the project</li>
-              <li>My merged pull request fixed two: bookings for past dates, and a crash when the date was empty</li>
-              <li>It added 5 tests</li>
-            </ul>
-            <p class="tech">Python, Django, PostgreSQL</p>
-            <p class="links"><a href="https://github.com/Ashutosh-Gupta84/Railway-Reservation-System/pull/8">My pull request</a> <a href="https://railbook-jyo6.onrender.com">Live demo</a> <a href="https://github.com/km-sapana/Railway-Reservation-System">Source code</a></p>
-            <p class="note">The demo can take about a minute to wake up.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="experience" class="alt">
-      <div class="wrap">
-        <h2>Experience</h2>
-        <div class="job">
-          <p class="when">May 2026 – Present</p>
-          <div>
-            <h3>Market Research Associate, Insight Era Labs</h3>
-            <p class="note">Gurugram</p>
-            <ul>
-              <li>Collect, clean and organise research data from multiple sources into structured datasets</li>
-              <li>Check data for accuracy and analyse it to spot trends</li>
-              <li>Prepare research summaries and reports for internal teams and clients</li>
-            </ul>
-          </div>
-        </div>
-        <div class="job">
-          <p class="when">Jul 2025 – Mar 2026</p>
-          <div>
-            <h3>IT Support &amp; Management, National Sugar Institute</h3>
-            <p class="note">Kanpur, Government of India institute</p>
-            <ul>
-              <li>Managed institute records and data, supporting database upkeep and regular backups</li>
-              <li>Resolved hardware, software and network issues for faculty, staff and students</li>
-              <li>Documented recurring issues and their fixes</li>
-            </ul>
-          </div>
+        </figure>
+        <div>
+          <h2>Finding bugs in a live app</h2>
+          <p>The <strong>Railway Reservation System</strong> is a Django booking site from my BCA, built with Ashutosh Gupta and Ayush Kumar Singh. In 2026 I tested it and reported four bugs.</p>
+          <ol class="bugs">
+            <li class="ok"><span>Fixed</span>Tickets could be booked for past dates</li>
+            <li class="ok"><span>Fixed</span>Search crashed when the date was empty</li>
+            <li><span>Reported</span>One train's fare was shown for every train</li>
+            <li><span>Reported</span>Forms accepted empty passwords and negative fares</li>
+          </ol>
+          <p class="links"><a href="https://github.com/Ashutosh-Gupta84/Railway-Reservation-System/pull/8">My merged fix</a><a href="https://railbook-jyo6.onrender.com">Live demo</a><a href="https://github.com/km-sapana/Railway-Reservation-System">Code</a></p>
+          <p class="small">The demo can take about a minute to wake up.</p>
         </div>
       </div>
     </section>
 
-    <section id="skills">
+    <section class="skills" id="skills">
       <div class="wrap">
-        <h2>Skills</h2>
-        <dl>
-          <div><dt>SQL</dt><dd>Joins, CTEs, window functions, CASE, aggregation</dd></div>
-          <div><dt>Databases</dt><dd>MySQL, SQLite, schema design, keys, constraints, indexes</dd></div>
-          <div><dt>Data and reporting</dt><dd>Python (pandas, Matplotlib), Excel, data cleaning and validation</dd></div>
-          <div><dt>Tools and testing</dt><dd>Git, GitHub Actions, pytest, Jira, functional and database testing</dd></div>
-          <div><dt>Learning now</dt><dd>Oracle Database and PL/SQL</dd></div>
-        </dl>
+        <div class="head">
+          <h2>Skills, with proof</h2>
+          <p>Each one opens the file where I used it.</p>
+        </div>
+        <ul class="proof" id="proof">
+          <li><a href="https://github.com/km-sapana/ipl-data-analysis/blob/main/sql/queries/scoring_by_season.sql"><b>Joins and CTEs</b><span>scoring_<wbr>by_<wbr>season.sql</span></a></li>
+          <li><a href="https://github.com/km-sapana/railway-booking-analysis/blob/main/sql/queries/route_revenue.sql"><b>Window functions</b><span>route_<wbr>revenue.sql</span></a></li>
+          <li><a href="https://github.com/km-sapana/ipl-data-analysis/blob/main/sql/queries/runs_by_phase.sql"><b>CASE and aggregation</b><span>runs_<wbr>by_<wbr>phase.sql</span></a></li>
+          <li><a href="https://github.com/km-sapana/ipl-data-analysis/blob/main/sql/schema.sql"><b>Schema design</b><span>schema.sql</span></a></li>
+          <li><a href="https://github.com/km-sapana/railway-booking-analysis/blob/main/analysis/clean.py"><b>Data cleaning in pandas</b><span>clean.py</span></a></li>
+          <li><a href="https://github.com/km-sapana/railway-booking-analysis/blob/main/analysis/report.py"><b>Excel reports</b><span>report.py</span></a></li>
+          <li><a href="https://github.com/km-sapana/ipl-data-analysis/blob/main/tests/test_analysis.py"><b>Testing with pytest</b><span>test_<wbr>analysis.py</span></a></li>
+          <li><a href="https://github.com/km-sapana/ipl-data-analysis/blob/main/.github/workflows/ci.yml"><b>GitHub Actions</b><span>ci.yml</span></a></li>
+        </ul>
+        <p class="also"><strong>Also:</strong> MySQL, SQLite, Matplotlib, Git, Jira, Django, HTML, CSS, JavaScript. <strong>Learning now:</strong> Oracle Database and PL/SQL.</p>
       </div>
     </section>
 
-    <section id="education" class="alt">
-      <div class="wrap two">
+    <section class="path" id="experience">
+      <div class="wrap duo">
+        <div>
+          <h2>Experience</h2>
+          <article>
+            <p class="when">May 2026 to present</p>
+            <h3>Market Research Associate</h3>
+            <p class="small">Insight Era Labs, Gurugram</p>
+            <p>I collect, clean and organise research data from multiple sources, check it for accuracy, and prepare summaries and reports for internal teams and clients.</p>
+          </article>
+          <article>
+            <p class="when">Jul 2025 to Mar 2026</p>
+            <h3>IT Support &amp; Management</h3>
+            <p class="small">National Sugar Institute, Kanpur (Government of India)</p>
+            <p>I managed institute records and data, supported database upkeep and backups, and resolved hardware, software and network issues for faculty, staff and students.</p>
+          </article>
+        </div>
         <div>
           <h2>Education</h2>
-          <h3>Master of Computer Applications</h3>
-          <p>Rama University, Kanpur, 2023 – 2025, 71%</p>
-          <h3>Bachelor of Computer Applications</h3>
-          <p>Rama University, Kanpur, 2020 – 2023, 74.92%</p>
-        </div>
-        <div>
-          <h2>Training</h2>
-          <ul>
-            <li>Data Analytics using Python and R, three-day workshop</li>
-            <li>Data Leadership World Summit 1.0, participant</li>
-            <li>App Developer Intern (virtual), Bharat Intern, April 2023</li>
-          </ul>
+          <article>
+            <p class="when">2023 to 2025</p>
+            <h3>Master of Computer Applications</h3>
+            <p class="small">Rama University, Kanpur, 71%</p>
+          </article>
+          <article>
+            <p class="when">2020 to 2023</p>
+            <h3>Bachelor of Computer Applications</h3>
+            <p class="small">Rama University, Kanpur, 74.92%</p>
+          </article>
+          <article>
+            <h3>Training</h3>
+            <p>Data Analytics using Python and R (three-day workshop), Data Leadership World Summit 1.0 (participant), App Developer Intern at Bharat Intern (virtual, April 2023).</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <section id="contact">
+    <section class="end" id="contact">
       <div class="wrap">
-        <h2>Hiring for a SQL or data role?</h2>
-        <p class="lead">I'm open to on-site and hybrid roles in Gurugram. LinkedIn is the quickest way to reach me.</p>
-        <p class="cta"><a class="btn primary" href="https://www.linkedin.com/in/km-sapana">Message me on LinkedIn</a> <a class="btn" href="https://github.com/km-sapana">See my GitHub</a></p>
+        <h2>Have a question for your data?</h2>
+        <p class="lead">I'm open to SQL Developer and Data Analyst roles in Gurugram, on-site or hybrid.</p>
+        <p class="cta"><a class="btn dark" href="https://www.linkedin.com/in/km-sapana">Message me on LinkedIn</a><a class="btn ink" href="assets/Km_Sapana_Resume.pdf">View resume</a></p>
       </div>
     </section>
   </main>
-  <footer><div class="wrap">© 2026 Km Sapana. IPL data from <a href="https://cricsheet.org">Cricsheet</a>.</div></footer>
-  <script src="assets/js/main.js"></script>
+
+  <footer><div class="wrap"><span>© 2026 Km Sapana</span><span>IPL data from <a href="https://cricsheet.org">Cricsheet</a></span></div></footer>
+  <script src="data.js"></script>
+  <script src="main.js"></script>
 </body>
 </html>
